@@ -1,7 +1,7 @@
-/*
- * Juego: NEXO ARCADE
+      /*
+  Juego: NEXO ARCADE
  * Modelo: Modelo A - Laberinto arcade: un jugador, duelo y serpiente
- * Integrantes: [Apellido1 Nombre1] y [Apellido2 Nombre2]
+ * Integrantes: [santana villarroel valentina camila] y [ceballos robles andreina brianna ]
  * Asignatura: Lenguaje de Programacion II (C++) - Seccion A
  */
 
